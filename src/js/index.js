@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 		// 4. Fazer uma requisição HTTP (POST) para a API do n8n, enviando o texto do formulário no corpo da requisição em formato JSON.
 		try {
-			const resposta = await fetch("http://localhost:5678/webhook/fundo-magico"), {
+			const resposta = await fetch("https://robertodias123.app.n8n.cloud/webhook/fundo-magico", {
 				method: "POST",
 				headers: {
 					"Content-Type": "application/json",
@@ -77,3 +77,4 @@ document.addEventListener("DOMContentLoaded", function () {
 	//    - Inserir o CSS retornado dinamicamente na página para aplicar o background.
 	// 7. Remover o indicador de carregamento após o recebimento da resposta.
 });
+
